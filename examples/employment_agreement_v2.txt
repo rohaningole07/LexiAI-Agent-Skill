@@ -1,0 +1,70 @@
+# EMPLOYMENT AGREEMENT
+
+**Document Type:** Employment Agreement  
+**Effective Date:** January 1, 2027
+
+## 1. Parties
+
+This Employment Agreement is entered into between:
+
+Employer: ABC Technologies Private Limited, Nagpur, Maharashtra, India.
+
+Employee: Rahul Sharma.
+
+## 2. Employment Position
+
+The Employer appoints the Employee as a Senior Software Developer.
+
+The Employee shall perform software development, maintenance, testing and technical leadership responsibilities.
+
+## 3. Compensation
+
+The Employee shall receive a monthly salary of INR 60,000.
+
+Salary shall be paid on or before the 5th day of each month.
+
+The Employer shall not withhold salary without a valid reason and applicable legal compliance.
+
+## 4. Working Hours
+
+The Employee shall work 8 hours per day, Monday through Friday.
+
+Additional working hours may be required depending on project requirements.
+
+Overtime compensation shall be provided according to applicable employment policies and laws.
+
+## 5. Confidentiality
+
+The Employee shall maintain confidentiality regarding all business information, customer information, source code and trade secrets.
+
+This obligation shall continue after termination of employment.
+
+## 6. Intellectual Property
+
+All software, inventions, designs and other work products created by the Employee during employment shall belong to the Employer, subject to applicable law.
+
+## 7. Non-Compete
+
+The Employee shall not disclose confidential business information or trade secrets to competing businesses.
+
+## 8. Termination
+
+Either party may terminate employment by providing 30 days of written notice, subject to applicable law.
+
+## 9. Liability
+
+The Employee shall be responsible for proven losses caused by intentional misconduct or negligence, subject to applicable law and contractual limitations.
+
+## 10. Governing Law
+
+This Agreement shall be governed by the laws applicable in India.
+
+## 11. Acceptance
+
+Both parties acknowledge that they have read and understood this agreement.
+
+Employer: ABC Technologies Private Limited
+
+Employee: Rahul Sharma
+
+**End of Agreement**

@@ -1,3 +1,12 @@
-pymupdf>=1.24,<2
-python-docx>=1.1,<2
-reportlab>=4,<6
+# LLM Integration
+google-genai>=3.9.0
+python-dotenv>=1.2.4
+pydantic>=2.14.4
+
+# RAG Knowledge Engine
+chromadb>=1.5.9
+pymupdf>=1.28.2
+python-docx>=1.2.0
+
+# PDF Report Generation
+reportlab>=5.1.3

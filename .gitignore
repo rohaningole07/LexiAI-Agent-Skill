@@ -20,3 +20,6 @@ Thumbs.db
 .env.*
 !.env.example
 data/chroma/
+
+# Local test documents
+data/test_documents/

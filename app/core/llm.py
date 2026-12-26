@@ -14,9 +14,9 @@ class GeminiService:
 
         self.client = genai.Client(
             api_key=settings.GEMINI_API_KEY,
-           http_options=types.HttpOptions(
-    timeout=60000
-)
+            http_options=types.HttpOptions(
+                timeout=60000
+            )
         )
 
         self.model = settings.GEMINI_MODEL
@@ -104,13 +104,16 @@ class GeminiService:
     def generate_text(
         self,
         prompt: str,
-        system_instruction: str = None
+        system_instruction: str = None,
+        max_output_tokens: int = 2048,
+        response_mime_type: str = None,
     ) -> str:
-        """Generate plain text using Gemini."""
+        """Generate text using Gemini with configurable output."""
 
         config = types.GenerateContentConfig(
             temperature=0.2,
-            max_output_tokens=2048,
+            max_output_tokens=max_output_tokens,
+            response_mime_type=response_mime_type,
             system_instruction=system_instruction
         )
 

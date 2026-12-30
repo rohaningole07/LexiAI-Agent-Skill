@@ -15,11 +15,15 @@ contract_analysis_output.json
 # Operating system files
 .DS_Store
 Thumbs.db
+
 # Environment variables
 .env
 .env.*
 !.env.example
+
+# Local databases and vector stores
 data/chroma/
+data/legal_sources/
 
 # Local test documents
 data/test_documents/
